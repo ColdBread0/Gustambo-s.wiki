@@ -11,3 +11,4 @@
 ![alt](<img width="732" height="515" alt="Captura6" src="https://github.com/user-attachments/assets/68280dfd-b0d3-415a-8613-0bff683951c6" />)
 
 ![alt](<img width="646" height="568" alt="Captura7" src="https://github.com/user-attachments/assets/f969a149-9dcc-44be-82e1-cb1fe5177145" />)
+
